@@ -1,9 +1,9 @@
 1. ubuntzei
 2. seg
+3. Easy Compare-and-Set (gym E)
 
 TO DO:
 
-3. Easy Compare-and-Set (gym E)
 4.  Matching Substrings
 5.  johnie
 6.  harta
