@@ -1,10 +1,9 @@
 1. ubuntzei
 2. seg
 3. Easy Compare-and-Set (gym E)
+4.  Matching Substrings
 
 TO DO:
-
-4.  Matching Substrings
 5.  johnie
 6.  harta
 7.  joc4
