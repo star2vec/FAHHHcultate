@@ -1,8 +1,8 @@
 1. ubuntzei
+2. seg
 
 TO DO:
 
-2. seg
 3. Easy Compare-and-Set (gym E)
 4.  Matching Substrings
 5.  johnie
