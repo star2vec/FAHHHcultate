@@ -3,9 +3,9 @@
 3. Easy Compare-and-Set (gym E)
 4.  Matching Substrings
 5.  johnie
+6.  harta
 
 TO DO:
-6.  harta
 7.  joc4
 8.  politia
 9.  drumuri2
